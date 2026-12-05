@@ -1,0 +1,29 @@
+Source: REGISTER 2026 PASIEN.xlsx
+  JANUARI 2026      339 rows
+  FEBRUARI 2026     273 rows
+  MARET 2026        192 rows
+  APRIL 2026        322 rows
+  MEI 2026          298 rows
+  JUNI 2026         334 rows
+  JULI 2026         365 rows
+  AGUSTUS 2026      288 rows
+  SEPTEMBER 2026    321 rows
+  OKTOBER 2026      347 rows
+  NOVEMBER 2026       0 rows  (skipped: empty)
+Rows read: 3079
+  dropped exact duplicate: JUNI 2026 row 205
+  dropped exact duplicate: AGUSTUS 2026 row 36
+Rows after dropping duplicates: 3077
+Unreadable dates: 0
+Combined specialty cases (first specialty kept): 9
+Invalid anesthesia -> "TIDAK TERCATAT": 2 {'-': 1, 'THT': 1}
+Missing or unreadable age: 14, outside 0–120 set to missing: 3
+Procedure categories: {'Batu saluran kemih': 811, 'Lainnya': 465, 'Katarak': 448, 'Patah tulang / pen': 241, 'Luka / debridemen': 211, 'Benjolan / tumor': 198, 'Sesar': 152, 'Selang cuci darah': 142, 'Prostat': 75, 'Hernia': 56, 'Hidrosefalus (VP shunt)': 43, 'Amandel': 43, 'Bedah kepala': 37, 'Usus buntu': 35, 'Gigi bungsu': 35, 'Batu empedu': 32, 'Kuret': 21, 'Bibir / langit sumbing': 20, 'Ambeien': 12}
+  presurgical_assessment    {'Lengkap': 2848, 'Tidak lengkap': 168, 'Tidak berlaku': 41, 'Kosong': 20}
+  surgical_consent          {'Lengkap': 2133, 'Tidak lengkap': 883, 'Tidak berlaku': 41, 'Kosong': 20}
+  site_marking              {'Tidak berlaku': 1285, 'Lengkap': 1271, 'Tidak lengkap': 415, 'Kosong': 106}
+  preanesthesia_assessment  {'Tidak lengkap': 1171, 'Lengkap': 1116, 'Tidak berlaku': 782, 'Kosong': 8}
+  anesthesia_consent        {'Tidak lengkap': 1482, 'Lengkap': 805, 'Tidak berlaku': 769, 'Kosong': 21}
+  safety_checklist          {'Lengkap': 3077}
+Dropped identifying columns: patient_name, medical_record_number, diagnosis, surgeon, anesthesiologist, assistant_1, assistant_2, scrub_nurse, circulating_nurse, anesthesia_nurse
+Result: 3077 surgeries, 01 Jan 2026 to 31 Oct 2026, 27 columns

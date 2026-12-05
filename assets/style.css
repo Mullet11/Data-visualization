@@ -1,0 +1,34 @@
+.block-container {padding-top: 1.4rem; padding-bottom: 1rem; max-width: 1600px;}
+h1 {font-size: 1.85rem !important; padding-bottom: 0 !important; letter-spacing: -0.01em;}
+h4 {font-size: 0.95rem !important; color: #52514e; margin: 0 0 .3rem 0 !important; padding: 0 !important;}
+.subtitle {color: #52514e; font-size: 0.95rem; margin: -0.2rem 0 0.9rem;}
+.male {color: #2a78d6 !important;}
+.female {color: #eb6834 !important;}
+.kpi {background: white; border: 1px solid #e8e7e3; border-radius: 10px; padding: 8px 10px; text-align: center; margin-bottom: 8px;}
+.kpi .label {font-size: 0.78rem; color: #52514e;}
+.kpi .value {font-size: 1.65rem; font-weight: 700; color: #0b0b0b; line-height: 1.15;}
+.kpi .detail {font-size: 0.74rem; color: #8a8984;}
+.banner {border-radius: 8px; padding: 8px 12px; font-size: 0.92rem; line-height: 1.35; height: 100%;}
+.banner.key {background: #eef4fc; border: 1px solid #cde2fb; color: #0d366b;}
+.banner.attention {background: #fdf0ef; border: 1px solid #f3c9c7; color: #7a1f1f;}
+.chart-title {font-size: 0.98rem; color: #0b0b0b; line-height: 1.25; margin: 0.3rem 0;}
+.chart-title span {font-size: 0.78rem !important; font-weight: 400;}
+.callout {background: #f6f5f2; border-left: 3px solid #184f95; border-radius: 4px; padding: 5px 9px; font-size: 0.8rem; color: #0b0b0b; line-height: 1.3; margin: -0.6rem 0 0.9rem;}
+.callout b.key {color: #184f95;}
+.card {background: white; border-left: 4px solid #184f95; border-radius: 6px; padding: 5px 10px; margin-bottom: 6px;}
+.card.both {border-image: linear-gradient(#2a78d6 50%, #eb6834 50%) 1; border-radius: 0;}
+.card .card-title {font-size: 0.74rem; font-weight: 700; color: #52514e; text-transform: uppercase; letter-spacing: .02em;}
+.card .card-value {font-size: 1.1rem; font-weight: 700; color: #0b0b0b; line-height: 1.2;}
+.card .card-text {font-size: 0.8rem; color: #52514e; line-height: 1.25;}
+.card .card-action {font-size: 0.76rem; font-weight: 700; color: #184f95; line-height: 1.25; margin-top: 2px;}
+table.ranking {width: 100%; border-collapse: collapse; font-size: 0.8rem; background: white;}
+table.ranking th {text-align: left; font-weight: 700; padding: 3px 4px; border-bottom: 2px solid #e8e7e3;}
+table.ranking td {padding: 3px 4px; border-bottom: 1px solid #e8e7e3; color: #0b0b0b; vertical-align: top;}
+table.ranking td.rank {color: #8a8984; width: 14px;}
+table.ranking .share {color: #8a8984;}
+table.framework {border-collapse: collapse; width: 100%; background: white;}
+table.framework td {vertical-align: top; padding: 4px 8px; font-size: 0.86rem; border-bottom: 1px solid #e8e7e3;}
+table.framework td.step {font-weight: 700; color: #184f95; white-space: nowrap; width: 90px;}
+.note {font-size: 0.72rem; color: #8a8984; margin-top: 2px;}
+.legend {font-size: 0.85rem;}
+.dot {display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 4px;}
